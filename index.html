@@ -1,0 +1,1899 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sirojbek Muxtorov — Senior Full-Stack &amp; AI/ML Engineer</title>
+
+  <meta name="description" content="Sirojbek Muxtorov — Full-Stack Software Engineer | AI/ML & Automation Engineer (Samarkand, Uzbekistan). Next.js, TypeScript, NestJS, Python, FastAPI, PostgreSQL, AI Agents, LangChain, RAG, Docker, CI/CD.">
+  <meta name="keywords" content="Sirojbek Muxtorov, Full-Stack Software Engineer, AI ML Engineer, Backend Architect, Samarkand, Next.js, NestJS, FastAPI, LangChain, Docker">
+  <meta name="author" content="Sirojbek Muxtorov">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sirojbek Muxtorov — Full-Stack Software Engineer | AI/ML &amp; Automation Engineer">
+  <meta property="og:description" content="Scalable web applications, modular backend architecture, AI-powered products, and business workflow automation.">
+  <meta property="og:image" content="assets/images/hero-profile.jpg">
+
+  <!-- Google Fonts: Plus Jakarta Sans + Hanken Grotesk + Inter + JetBrains Mono + Material Symbols -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6.5.2 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Main Design System Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <canvas id="ambientCanvas" class="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Custom Desktop Sapphire Cursor Follower -->
+  <div id="cursorGlow" class="cursor-glow" aria-hidden="true"></div>
+  <div id="cursorDot" class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- =========================================================================
+       FLOATING CAPSULE NAVIGATION BAR (Linear / Raycast Inspired)
+       ========================================================================= -->
+  <header id="siteHeader" class="site-header">
+    <div class="nav-capsule">
+      <a href="#home" class="brand-logo" aria-label="Sirojbek Muxtorov bosh sahifa">
+        <span class="brand-emblem">SM</span>
+        <!-- <span class="brand-wordmark">Sirojbek<span>.eng</span></span> -->
+      </a>
+
+      <nav class="desktop-nav" aria-label="Asosiy navigatsiya">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active" data-i18n="nav_home">Asosiy</a></li>
+          <li><a href="#about" class="nav-link" data-i18n="nav_about">Haqimda</a></li>
+          <li><a href="#experience" class="nav-link" data-i18n="nav_exp">Tajriba</a></li>
+          <li><a href="#skills" class="nav-link" data-i18n="nav_skills">Stack</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="nav_projects">Loyihalar</a></li>
+          <li><a href="#services" class="nav-link" data-i18n="nav_services">Xizmatlar</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Aloqa</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right-actions">
+        <div class="lang-switch" role="group" aria-label="Tilni tanlash">
+          <button type="button" class="lang-btn" data-lang-btn="uz" aria-pressed="true">UZ</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="#contact" class="nav-cta-pill">
+          <span data-i18n="nav_cta">Bog‘lanish</span>
+          <span class="material-symbols-outlined" aria-hidden="true">north_east</span>
+        </a>
+
+        <button
+          type="button"
+          id="mobileMenuToggle"
+          class="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobileNavPanel"
+          aria-label="Menyuni ochish"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <nav id="mobileNavPanel" class="mobile-nav-panel" aria-label="Mobil navigatsiya">
+      <ul class="mobile-nav-links">
+        <li><a href="#home" class="is-active"><span data-i18n="nav_home">Asosiy</span><span class="material-symbols-outlined" aria-hidden="true">north_east</span></a></li>
+        <li><a href="#about"><span data-i18n="nav_about">Haqimda</span><span class="material-symbols-outlined" aria-hidden="true">north_east</span></a></li>
+        <li><a href="#experience"><span data-i18n="nav_exp">Tajriba (6)</span><span class="material-symbols-outlined" aria-hidden="true">north_east</span></a></li>
+        <li><a href="#skills"><span data-i18n="nav_skills">Stack (58)</span><span class="material-symbols-outlined" aria-hidden="true">north_east</span></a></li>
+        <li><a href="#projects"><span data-i18n="nav_projects">Loyihalar (11)</span><span class="material-symbols-outlined" aria-hidden="true">north_east</span></a></li>
+        <li><a href="#services"><span data-i18n="nav_services">Xizmatlar</span><span class="material-symbols-outlined" aria-hidden="true">north_east</span></a></li>
+        <li><a href="#education"><span data-i18n="nav_edu">Ta’lim</span><span class="material-symbols-outlined" aria-hidden="true">north_east</span></a></li>
+        <li><a href="#contact"><span data-i18n="nav_contact">Aloqa</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =======================================================================
+         1. HERO SECTION (#home)
+         ======================================================================= -->
+    <section id="home" class="hero-section">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-lines" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Left Editorial Column -->
+        <div class="hero-copy-col">
+          <div class="hero-status-bar">
+            <span class="status-live-tag">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span data-i18n="status_badge">OPEN TO WORK</span>
+            </span>
+            <span class="status-role-text" data-i18n="hero_pill">Samarkand, UZ &bull; Remote Worldwide</span>
+          </div>
+
+          <span class="hero-identity-kicker">SIROJBEK MUXTOROV &mdash; FULL-STACK &amp; AI/ML ENGINEER</span>
+
+          <h1 class="hero-display-title">
+            <span data-i18n="hero_line_1">Kengayuvchan</span>
+            <span class="accent-line" data-i18n="hero_line_2">Full-Stack va AI</span>
+            <span data-i18n="hero_line_3">tizimlar muhandisligi.</span>
+          </h1>
+
+          <!-- Dynamic Specialty Console Pill with WCAG 2.2.2 Pause Control -->
+          <div class="role-ticker-row">
+            <span class="role-ticker-prefix">~/stack $</span>
+            <span id="roleTickerText" class="role-ticker-text">Next.js &bull; NestJS &bull; FastAPI &bull; AI Agents</span>
+            <button
+              type="button"
+              id="tickerToggleBtn"
+              class="ticker-pause-btn"
+              aria-label="Matn animatsiyasini to‘xtatish"
+              title="Animatsiyani to‘xtatish / davom ettirish"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">pause</span>
+            </button>
+          </div>
+
+          <p class="hero-lead" data-i18n="hero_lead">
+            Zamonaviy veb-platformalar, modulli backend arxitekturasi, AI agentlar va biznes avtomatlashtirish tizimlarini ishlab chiquvchi dasturiy ta’minot muhandisi. Talablar tahlili va ma’lumotlar bazasi dizaynidan tortib, Docker, CI/CD va cloud production’gacha to‘liq SDLC bo‘yicha ishlayman.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn-primary">
+              <span data-i18n="hero_cta_work">Tanlangan loyihalar</span>
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+            <button type="button" id="openCvModalBtn" class="btn-outline">
+              <span data-i18n="hero_cta_cv">Senior CV / PDF</span>
+              <span class="material-symbols-outlined" aria-hidden="true">description</span>
+            </button>
+          </div>
+
+          <!-- 4-Column Specular Glass Metric Cards -->
+          <div class="hero-stats-strip">
+            <div class="stat-cell">
+              <div class="stat-top">
+                <span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span>
+                <span class="stat-number">2023+</span>
+              </div>
+              <span class="stat-caption" data-i18n="stat_1">Tijoriy tajriba</span>
+            </div>
+
+            <div class="stat-cell">
+              <div class="stat-top">
+                <span class="material-symbols-outlined" aria-hidden="true">deployed_code</span>
+                <span class="stat-number">11+</span>
+              </div>
+              <span class="stat-caption" data-i18n="stat_2">Production tizimlar</span>
+            </div>
+
+            <div class="stat-cell">
+              <div class="stat-top">
+                <span class="material-symbols-outlined" aria-hidden="true">terminal</span>
+                <span class="stat-number">58+</span>
+              </div>
+              <span class="stat-caption" data-i18n="stat_3">Texnik vositalar</span>
+            </div>
+
+            <div class="stat-cell">
+              <div class="stat-top">
+                <span class="material-symbols-outlined" aria-hidden="true">business_center</span>
+                <span class="stat-number">6</span>
+              </div>
+              <span class="stat-caption" data-i18n="stat_4">Kompaniya &amp; Startup</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Portrait Stage -->
+        <div class="hero-visual-col">
+          <div class="portrait-stage">
+            <div class="portrait-ambient-halo" aria-hidden="true"></div>
+
+            <!-- Top-left Floating Telemetry Badge -->
+            <div class="hero-stack-badge">
+              <span class="material-symbols-outlined" aria-hidden="true">hub</span>
+              <span>Next.js &bull; NestJS &bull; FastAPI</span>
+            </div>
+
+            <!-- Specular Sapphire Bezel Frame -->
+            <figure class="portrait-frame">
+              <div class="portrait-inner">
+                <img
+                  src="assets/images/hero-profile.jpg"
+                  alt="Sirojbek Muxtorov — Full-Stack Software Engineer va AI/ML Engineer"
+                  class="portrait-photo"
+                  fetchpriority="high"
+                >
+                <figcaption class="portrait-caption-inside">
+                  <div>
+                    <span class="portrait-caption-tag">FULL-STACK &amp; AI ARCHITECT</span>
+                    <span class="portrait-caption-role">Sirojbek Muxtorov</span>
+                  </div>
+                </figcaption>
+              </div>
+            </figure>
+
+            <!-- Right Floating AI Telemetry Card -->
+            <div class="hero-availability-card">
+              <span class="material-symbols-outlined" aria-hidden="true">smart_toy</span>
+              <div>
+                <div class="availability-title" data-i18n="avail_title">AI Agents &amp; RAG</div>
+                <div class="availability-sub" data-i18n="avail_sub">LangChain &bull; LLM &bull; Docker</div>
+              </div>
+            </div>
+
+            <!-- Clean Quick-Access Dock Under Portrait -->
+            <div class="portrait-quick-dock" aria-label="Tezkor profil havolalari">
+              <a href="https://github.com/sirojbekmuxtorov2006" target="_blank" rel="noopener noreferrer" class="dock-pill-link">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </a>
+              <a href="tel:+998908881606" class="dock-pill-link">
+                <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                <span>+998 90 888 16 06</span>
+              </a>
+              <button type="button" id="railCvBtn" class="dock-pill-link">
+                <span class="material-symbols-outlined" aria-hidden="true">download</span>
+                <span>Resume</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         CORE ARCHITECTURE RIBBON
+         ======================================================================= -->
+    <div class="stack-ribbon-bar" aria-label="Asosiy texnologiyalar">
+      <div class="container ribbon-flex">
+        <span class="ribbon-kicker">PRODUCTION ECOSYSTEM</span>
+        <div class="ribbon-items">
+          <span class="ribbon-item"><i class="fa-brands fa-react" aria-hidden="true"></i> Next.js &amp; React</span>
+          <span class="ribbon-item"><i class="fa-solid fa-code" aria-hidden="true"></i> TypeScript</span>
+          <span class="ribbon-item"><i class="fa-brands fa-node-js" aria-hidden="true"></i> Node.js &amp; NestJS</span>
+          <span class="ribbon-item"><i class="fa-brands fa-python" aria-hidden="true"></i> Python &amp; FastAPI</span>
+          <span class="ribbon-item"><i class="fa-solid fa-robot" aria-hidden="true"></i> LangChain &amp; RAG</span>
+          <span class="ribbon-item"><i class="fa-solid fa-database" aria-hidden="true"></i> PostgreSQL &amp; Redis</span>
+          <span class="ribbon-item"><i class="fa-brands fa-docker" aria-hidden="true"></i> Docker &amp; CI/CD</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =======================================================================
+         2. PROFESSIONAL SUMMARY & ARCHITECTURE CONSOLE (#about)
+         ======================================================================= -->
+    <section id="about" class="section-block">
+      <div class="container about-grid">
+
+        <!-- Left: Live Senior SDLC & Architecture Console -->
+        <div class="console-showcase-wrap" data-reveal>
+          <div class="arch-console-card">
+            <div class="console-topbar">
+              <div class="console-dots" aria-hidden="true">
+                <span class="console-dot is-red"></span>
+                <span class="console-dot is-amber"></span>
+                <span class="console-dot is-green"></span>
+              </div>
+              <span class="console-host">sirojbek@samarkand-prod: ~/architecture.ts</span>
+              <span class="console-status">PRODUCTION</span>
+            </div>
+
+            <div class="console-code-body">
+              <div><span class="code-prompt">$</span> <span class="code-cmd">cat senior_engineer.manifest.json</span></div>
+              <div>{</div>
+              <div>&nbsp;&nbsp;<span class="code-key">"engineer"</span>: <span class="code-str">"Sirojbek Muxtorov"</span>,</div>
+              <div>&nbsp;&nbsp;<span class="code-key">"base"</span>: <span class="code-str">"Samarkand, Uzbekistan (Remote)"</span>,</div>
+              <div>&nbsp;&nbsp;<span class="code-key">"github"</span>: <span class="code-str">"github.com/sirojbekmuxtorov2006"</span>,</div>
+              <div>&nbsp;&nbsp;<span class="code-key">"architecture"</span>: [<span class="code-str">"Modular Design"</span>, <span class="code-str">"REST APIs"</span>, <span class="code-str">"WebSockets"</span>],</div>
+              <div>&nbsp;&nbsp;<span class="code-key">"security"</span>: [<span class="code-str">"JWT"</span>, <span class="code-str">"Refresh Tokens"</span>, <span class="code-str">"RBAC"</span>, <span class="code-str">"Webhooks"</span>],</div>
+              <div>&nbsp;&nbsp;<span class="code-key">"payments"</span>: [<span class="code-str">"Stripe"</span>, <span class="code-str">"Payme"</span>, <span class="code-str">"Click"</span>, <span class="code-str">"Uzum"</span>],</div>
+              <div>&nbsp;&nbsp;<span class="code-key">"ai_engines"</span>: [<span class="code-str">"AI Agents"</span>, <span class="code-str">"LangChain"</span>, <span class="code-str">"RAG"</span>, <span class="code-str">"Pinecone"</span>],</div>
+              <div>&nbsp;&nbsp;<span class="code-key">"end_to_end_sdlc"</span>: <span class="code-bool">true</span></div>
+              <div>}</div>
+              <div><span class="code-comment">// Reliable &bull; Maintainable &bull; Scalable &bull; User-Oriented</span></div>
+            </div>
+          </div>
+
+          <div class="about-floating-badge">
+            <span class="material-symbols-outlined" aria-hidden="true">verified</span>
+            <strong data-i18n="about_badge">To‘liq SDLC: Tahlil va arxitekturadan tortib Cloud deploy’gacha</strong>
+          </div>
+        </div>
+
+        <!-- Right: Professional Summary, Languages & Highlights -->
+        <div class="about-copy-col" data-reveal>
+          <span class="eyebrow-label" data-i18n="about_eyebrow">PROFESSIONAL SUMMARY</span>
+          <h2 class="section-title" data-i18n="about_title">Ishonchli, kengayuvchan va biznesga yo‘naltirilgan dasturiy tizimlar muhandisi.</h2>
+
+          <p class="about-bio" data-i18n="about_p1">
+            Next.js, React, TypeScript, Node.js, NestJS, Python, FastAPI, PostgreSQL va MongoDB yordamida zamonaviy veb-ilovalar, modulli backend tizimlar, AI mahsulotlar hamda biznes avtomatlashtirish yechimlarini ishlab chiqaman.
+          </p>
+          <p class="about-bio" data-i18n="about_p2">
+            REST API dizayni, JWT / Refresh Token va RBAC xavfsizligi, murakkab ma’lumotlar bazasi arxitekturasi, xalqaro va mahalliy to‘lov tizimlari (Stripe, Payme, Click, Uzum), AI agentlar, Docker hamda CI/CD cloud deploy bo‘yicha mustahkam amaliy tajribaga egaman.
+          </p>
+
+          <!-- Spoken Languages Row -->
+          <div class="languages-grid" aria-label="Biladigan tillar">
+            <div class="lang-proficiency-card">
+              <span class="lang-name">O‘zbek tili</span>
+              <span class="lang-level">Native Speaker</span>
+            </div>
+            <div class="lang-proficiency-card">
+              <span class="lang-name">English</span>
+              <span class="lang-level">B2 / Upper-Intermediate</span>
+            </div>
+            <div class="lang-proficiency-card">
+              <span class="lang-name">Русский язык</span>
+              <span class="lang-level">Professional Working</span>
+            </div>
+          </div>
+
+          <div class="about-highlights-grid">
+            <div class="glass-card interactive-card highlight-pill-card">
+              <span class="material-symbols-outlined" aria-hidden="true">account_tree</span>
+              <span class="highlight-pill-text">Modular Architecture &amp; System Design</span>
+            </div>
+
+            <div class="glass-card interactive-card highlight-pill-card">
+              <span class="material-symbols-outlined" aria-hidden="true">smart_toy</span>
+              <span class="highlight-pill-text">AI Agents, LLM &amp; Workflow Automation</span>
+            </div>
+
+            <div class="glass-card interactive-card highlight-pill-card">
+              <span class="material-symbols-outlined" aria-hidden="true">admin_panel_settings</span>
+              <span class="highlight-pill-text">JWT, Refresh Tokens &amp; RBAC Auth</span>
+            </div>
+
+            <div class="glass-card interactive-card highlight-pill-card">
+              <span class="material-symbols-outlined" aria-hidden="true">payments</span>
+              <span class="highlight-pill-text">Stripe, Payme, Click &amp; Uzum Integratsiya</span>
+            </div>
+          </div>
+
+          <a href="#experience" class="btn-outline btn-outline-pill">
+            <span data-i18n="about_cta">Ish tajribam bilan tanishing</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         3. PROFESSIONAL EXPERIENCE VERTICAL TIMELINE (#experience — 6 Roles)
+         ======================================================================= -->
+    <section id="experience" class="section-block section-surface-band">
+      <div class="container">
+
+        <div class="section-header-center" data-reveal>
+          <span class="eyebrow-label" data-i18n="exp_eyebrow">CAREER TIMELINE</span>
+          <h2 class="section-title" data-i18n="exp_title">Amaliy Muhandislik Tajribasi</h2>
+          <p class="section-subtitle" data-i18n="exp_sub">
+            Startaplar, ta’lim va media platformalari, IT markazlar hamda xalqaro va mahalliy mijozlar bilan real production loyihalardagi faoliyat.
+          </p>
+        </div>
+
+        <div class="career-timeline">
+
+          <!-- 01. Freelance Full-Stack Developer -->
+          <article class="glass-card rim-light interactive-card timeline-entry is-current" data-reveal>
+            <div class="timeline-meta-col">
+              <span class="exp-period-badge">2023 — Present</span>
+              <div class="exp-company-name">Freelance &amp; B2B Engineering</div>
+              <span class="exp-location-tag">
+                <span class="material-symbols-outlined" aria-hidden="true">public</span>
+                <span>Remote Worldwide</span>
+              </span>
+            </div>
+
+            <div class="timeline-body-col">
+              <h3 class="exp-role-title">Full-Stack &amp; AI Automation Engineer</h3>
+              <ul class="exp-bullet-list">
+                <li>Biznes va mijozlar uchun maxsus full-stack ilovalar, SaaS, E-Commerce, CMS va boshqaruv panellarini yaratish.</li>
+                <li>Node.js, NestJS, Python va FastAPI yordamida modulli backend servislar hamda REST API arxitekturasini qurish.</li>
+                <li>Stripe, Payme, Click va Uzum to‘lov shlyuzlarini xavfsiz tranzaksiyalar bilan integratsiya qilish.</li>
+                <li>Telegram botlar, AI avtomatlashtirish tizimlari, JWT/RBAC avtorizatsiya va Docker/Vercel/Railway/Cloud deploy.</li>
+              </ul>
+              <div class="service-pills-row">
+                <span class="stack-pill">Next.js</span>
+                <span class="stack-pill">NestJS</span>
+                <span class="stack-pill">FastAPI</span>
+                <span class="stack-pill">PostgreSQL</span>
+                <span class="stack-pill">Stripe / Payme / Click / Uzum</span>
+                <span class="stack-pill">AI Agents</span>
+                <span class="stack-pill">Docker</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02. Startup -->
+          <article class="glass-card rim-light interactive-card timeline-entry" data-reveal>
+            <div class="timeline-meta-col">
+              <span class="exp-period-badge">Startup Role</span>
+              <div class="exp-company-name">Tech Startup</div>
+              <span class="exp-location-tag">
+                <span class="material-symbols-outlined" aria-hidden="true">laptop_mac</span>
+                <span>Remote</span>
+              </span>
+            </div>
+
+            <div class="timeline-body-col">
+              <h3 class="exp-role-title">Full-Stack Developer</h3>
+              <ul class="exp-bullet-list">
+                <li>Next.js, TypeScript, NestJS va PostgreSQL asosida zamonaviy full-stack veb-ilovalarni ishlab chiqish va production’da qo‘llab-quvvatlash.</li>
+                <li>Modulli backend arxitekturasi, kengayuvchan RESTful API’lar hamda JWT, Refresh Tokens va RBAC xavfsizlik tizimini joriy etish.</li>
+                <li>PostgreSQL va Prisma ORM orqali relyatsion sxemalarni boshqarish, moslashuvchan admin panellar yaratish va Docker konteynerlashtirish.</li>
+              </ul>
+              <div class="service-pills-row">
+                <span class="stack-pill">Next.js</span>
+                <span class="stack-pill">TypeScript</span>
+                <span class="stack-pill">NestJS</span>
+                <span class="stack-pill">PostgreSQL</span>
+                <span class="stack-pill">Prisma ORM</span>
+                <span class="stack-pill">JWT &amp; RBAC</span>
+                <span class="stack-pill">Docker</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03. Flashcards UZ -->
+          <article class="glass-card rim-light interactive-card timeline-entry" data-reveal>
+            <div class="timeline-meta-col">
+              <span class="exp-period-badge">EdTech Product</span>
+              <div class="exp-company-name">Flashcards UZ</div>
+              <span class="exp-location-tag">
+                <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+                <span>Uzbekistan</span>
+              </span>
+            </div>
+
+            <div class="timeline-body-col">
+              <h3 class="exp-role-title">Full-Stack Developer</h3>
+              <ul class="exp-bullet-list">
+                <li>Raqamli flashcard’larga asoslangan interaktiv ta’lim platformasining zamonaviy frontend interfeysi va qayta ishlatiluvchi komponentlarini ishlab chiqish.</li>
+                <li>Backend API’lar, foydalanuvchi autentifikatsiyasi hamda o‘quv kontenti va progress ma’lumotlari uchun DB sxemalarini qurish.</li>
+              </ul>
+              <div class="service-pills-row">
+                <span class="stack-pill">Next.js</span>
+                <span class="stack-pill">TypeScript</span>
+                <span class="stack-pill">Node.js</span>
+                <span class="stack-pill">PostgreSQL</span>
+                <span class="stack-pill">REST APIs</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04. IT Center -->
+          <article class="glass-card rim-light interactive-card timeline-entry" data-reveal>
+            <div class="timeline-meta-col">
+              <span class="exp-period-badge">Infra &amp; CI/CD</span>
+              <div class="exp-company-name">IT Center</div>
+              <span class="exp-location-tag">
+                <span class="material-symbols-outlined" aria-hidden="true">dns</span>
+                <span>Uzbekistan</span>
+              </span>
+            </div>
+
+            <div class="timeline-body-col">
+              <h3 class="exp-role-title">DevOps / Software Engineering</h3>
+              <ul class="exp-bullet-list">
+                <li>Linux dasturlash va deploy server muhitlarini sozlash, ilovalarni Docker konteynerlariga joylash hamda Nginx konfiguratsiyalarini boshqarish.</li>
+                <li>Git/GitHub jamoaviy ish oqimlari va CI/CD tamoyillari asosida avtomatlashtirilgan deploy quvurlarini yo‘lga qo‘yish.</li>
+              </ul>
+              <div class="service-pills-row">
+                <span class="stack-pill">Linux</span>
+                <span class="stack-pill">Docker</span>
+                <span class="stack-pill">Nginx</span>
+                <span class="stack-pill">GitHub Actions</span>
+                <span class="stack-pill">CI/CD</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05. 21-ASR -->
+          <article class="glass-card rim-light interactive-card timeline-entry" data-reveal>
+            <div class="timeline-meta-col">
+              <span class="exp-period-badge">Digital Media</span>
+              <div class="exp-company-name">21-ASR</div>
+              <span class="exp-location-tag">
+                <span class="material-symbols-outlined" aria-hidden="true">campaign</span>
+                <span>Uzbekistan</span>
+              </span>
+            </div>
+
+            <div class="timeline-body-col">
+              <h3 class="exp-role-title">SMM &amp; Web Developer</h3>
+              <ul class="exp-bullet-list">
+                <li>21-ASR platformasining raqamli o‘sishiga hissa qo‘shish, zamonaviy landing sahifalar va qayta ishlatiluvchi frontend komponentlar yaratish.</li>
+                <li>Mobil, planshet va desktop qurilmalarda moslashuvchanlikni oshirish hamda veb-ishlanmani raqamli kontent oqimlari bilan birlashtirish.</li>
+              </ul>
+              <div class="service-pills-row">
+                <span class="stack-pill">Next.js</span>
+                <span class="stack-pill">React</span>
+                <span class="stack-pill">Tailwind CSS</span>
+                <span class="stack-pill">Responsive UX</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06. Meteor -->
+          <article class="glass-card rim-light interactive-card timeline-entry" data-reveal>
+            <div class="timeline-meta-col">
+              <span class="exp-period-badge">Engineering</span>
+              <div class="exp-company-name">Meteor</div>
+              <span class="exp-location-tag">
+                <span class="material-symbols-outlined" aria-hidden="true">code</span>
+                <span>Uzbekistan</span>
+              </span>
+            </div>
+
+            <div class="timeline-body-col">
+              <h3 class="exp-role-title">Software Developer</h3>
+              <ul class="exp-bullet-list">
+                <li>Veb va dasturiy ilovalarning frontend hamda backend funksionalligini ishlab chiqish, REST API va ma’lumotlar bazalarini integratsiya qilish.</li>
+                <li>Debugging, testlash, unumdorlikni optimallashtirish va yangi funksional modullar arxitekturasida qatnashish.</li>
+              </ul>
+              <div class="service-pills-row">
+                <span class="stack-pill">JavaScript</span>
+                <span class="stack-pill">Node.js</span>
+                <span class="stack-pill">REST APIs</span>
+                <span class="stack-pill">Databases</span>
+                <span class="stack-pill">Git</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. TECHNICAL SKILLS SECTION (#skills — 6 Categories, 58 Tools)
+         ======================================================================= -->
+    <section id="skills" class="section-block">
+      <div class="container">
+
+        <div class="section-header-center" data-reveal>
+          <span class="eyebrow-label" data-i18n="skills_eyebrow">TECHNICAL ARSENAL</span>
+          <h2 class="section-title" data-i18n="skills_title">Texnik Arsenal va Muhandislik Vositalari</h2>
+          <p class="section-subtitle" data-i18n="skills_sub">
+            6 ta muhandislik yo‘nalishi bo‘yicha real production muhitida qo‘llaniladigan 58 ta texnologiya va arxitektura amaliyotlari.
+          </p>
+        </div>
+
+        <div class="tablist-scroller-wrap" data-reveal>
+          <div class="filter-tablist" role="group" aria-label="Texnologiya yo‘nalishlari filtri">
+            <button type="button" class="filter-tab" data-skill-filter="all" aria-pressed="true">
+              <span data-i18n="filter_all">Barchasi</span>
+              <span class="tab-count">58</span>
+            </button>
+            <button type="button" class="filter-tab" data-skill-filter="frontend" aria-pressed="false">
+              <span>Frontend</span>
+              <span class="tab-count">9</span>
+            </button>
+            <button type="button" class="filter-tab" data-skill-filter="backend" aria-pressed="false">
+              <span>Backend &amp; Systems</span>
+              <span class="tab-count">10</span>
+            </button>
+            <button type="button" class="filter-tab" data-skill-filter="aiml" aria-pressed="false">
+              <span>AI / Machine Learning</span>
+              <span class="tab-count">12</span>
+            </button>
+            <button type="button" class="filter-tab" data-skill-filter="database" aria-pressed="false">
+              <span>Databases</span>
+              <span class="tab-count">7</span>
+            </button>
+            <button type="button" class="filter-tab" data-skill-filter="devops" aria-pressed="false">
+              <span>DevOps &amp; Cloud</span>
+              <span class="tab-count">10</span>
+            </button>
+            <button type="button" class="filter-tab" data-skill-filter="engineering" aria-pressed="false">
+              <span>Software Engineering</span>
+              <span class="tab-count">10</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="skills-bento-grid">
+
+          <!-- 1. Frontend (9) -->
+          <article class="glass-card rim-light interactive-card skill-domain-card" data-skill-domain="frontend" data-reveal>
+            <div class="domain-card-top">
+              <div class="domain-icon-wrap">
+                <span class="material-symbols-outlined" aria-hidden="true">web</span>
+              </div>
+              <span class="domain-count-pill">9 ta vosita</span>
+            </div>
+            <div>
+              <h3 class="domain-title">Frontend Dasturlash</h3>
+              <p class="domain-desc">Zamonaviy, tezkor va barcha ekranlarga moslashuvchan foydalanuvchi interfeyslari</p>
+            </div>
+            <div class="domain-tools-grid">
+              <span class="tech-chip"><i class="fa-solid fa-n" aria-hidden="true"></i> Next.js</span>
+              <span class="tech-chip"><i class="fa-brands fa-react" aria-hidden="true"></i> React.js</span>
+              <span class="tech-chip"><i class="fa-solid fa-code" aria-hidden="true"></i> TypeScript</span>
+              <span class="tech-chip"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</span>
+              <span class="tech-chip"><i class="fa-solid fa-wind" aria-hidden="true"></i> Tailwind CSS</span>
+              <span class="tech-chip"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> shadcn/ui</span>
+              <span class="tech-chip"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Redux Toolkit</span>
+              <span class="tech-chip"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i> TanStack Query</span>
+              <span class="tech-chip"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> Responsive Design</span>
+            </div>
+            <div class="domain-footer-bar">
+              <span class="domain-footer-label">Amaliy tajriba</span>
+              <span class="production-badge">Production</span>
+            </div>
+          </article>
+
+          <!-- 2. Backend & Tizimlar (10) -->
+          <article class="glass-card rim-light interactive-card skill-domain-card" data-skill-domain="backend" data-reveal>
+            <div class="domain-card-top">
+              <div class="domain-icon-wrap">
+                <span class="material-symbols-outlined" aria-hidden="true">dns</span>
+              </div>
+              <span class="domain-count-pill">10 ta vosita</span>
+            </div>
+            <div>
+              <h3 class="domain-title">Backend &amp; Tizimlar</h3>
+              <p class="domain-desc">Kengayuvchan API lar, mikroxizmatlar va yuqori yuklamali server logikasi</p>
+            </div>
+            <div class="domain-tools-grid">
+              <span class="tech-chip"><i class="fa-brands fa-node-js" aria-hidden="true"></i> Node.js</span>
+              <span class="tech-chip"><i class="fa-solid fa-shield-cat" aria-hidden="true"></i> NestJS</span>
+              <span class="tech-chip"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Express.js</span>
+              <span class="tech-chip"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</span>
+              <span class="tech-chip"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> FastAPI</span>
+              <span class="tech-chip"><i class="fa-solid fa-cubes" aria-hidden="true"></i> Django</span>
+              <span class="tech-chip"><i class="fa-brands fa-php" aria-hidden="true"></i> PHP</span>
+              <span class="tech-chip"><i class="fa-brands fa-laravel" aria-hidden="true"></i> Laravel</span>
+              <span class="tech-chip"><i class="fa-solid fa-arrow-right-arrow-left" aria-hidden="true"></i> REST APIs</span>
+              <span class="tech-chip"><i class="fa-solid fa-plug" aria-hidden="true"></i> WebSockets</span>
+            </div>
+            <div class="domain-footer-bar">
+              <span class="domain-footer-label">Amaliy tajriba</span>
+              <span class="production-badge">Production</span>
+            </div>
+          </article>
+
+          <!-- 3. AI / Machine Learning (12) -->
+          <article class="glass-card rim-light interactive-card skill-domain-card" data-skill-domain="aiml" data-reveal>
+            <div class="domain-card-top">
+              <div class="domain-icon-wrap">
+                <span class="material-symbols-outlined" aria-hidden="true">neurology</span>
+              </div>
+              <span class="domain-count-pill">12 ta vosita</span>
+            </div>
+            <div>
+              <h3 class="domain-title">AI / Machine Learning</h3>
+              <p class="domain-desc">Intellektual agentlar, LLM ilovalar, vektorli RAG qidiruv va kompyuter ko‘rishi</p>
+            </div>
+            <div class="domain-tools-grid">
+              <span class="tech-chip"><i class="fa-solid fa-robot" aria-hidden="true"></i> AI Agents</span>
+              <span class="tech-chip"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> LLM Applications</span>
+              <span class="tech-chip"><i class="fa-solid fa-link" aria-hidden="true"></i> LangChain</span>
+              <span class="tech-chip"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i> RAG</span>
+              <span class="tech-chip"><i class="fa-solid fa-compass" aria-hidden="true"></i> Vector Search</span>
+              <span class="tech-chip"><i class="fa-solid fa-face-smile" aria-hidden="true"></i> Hugging Face</span>
+              <span class="tech-chip"><i class="fa-solid fa-fire-flame-curved" aria-hidden="true"></i> PyTorch</span>
+              <span class="tech-chip"><i class="fa-solid fa-microchip" aria-hidden="true"></i> TensorFlow</span>
+              <span class="tech-chip"><i class="fa-solid fa-language" aria-hidden="true"></i> NLP</span>
+              <span class="tech-chip"><i class="fa-solid fa-eye" aria-hidden="true"></i> Computer Vision</span>
+              <span class="tech-chip"><i class="fa-solid fa-crosshairs" aria-hidden="true"></i> YOLO</span>
+              <span class="tech-chip"><i class="fa-solid fa-camera" aria-hidden="true"></i> OpenCV</span>
+            </div>
+            <div class="domain-footer-bar">
+              <span class="domain-footer-label">Amaliy tajriba</span>
+              <span class="production-badge">Production</span>
+            </div>
+          </article>
+
+          <!-- 4. Databases (7) -->
+          <article class="glass-card rim-light interactive-card skill-domain-card" data-skill-domain="database" data-reveal>
+            <div class="domain-card-top">
+              <div class="domain-icon-wrap">
+                <span class="material-symbols-outlined" aria-hidden="true">database</span>
+              </div>
+              <span class="domain-count-pill">7 ta vosita</span>
+            </div>
+            <div>
+              <h3 class="domain-title">Ma’lumotlar Bazalari</h3>
+              <p class="domain-desc">Relyatsion, NoSQL, in-memory kesh va yuqori o‘lchamli vektor ma’lumotlar omborlari</p>
+            </div>
+            <div class="domain-tools-grid">
+              <span class="tech-chip"><i class="fa-solid fa-database" aria-hidden="true"></i> PostgreSQL</span>
+              <span class="tech-chip"><i class="fa-solid fa-gem" aria-hidden="true"></i> Prisma ORM</span>
+              <span class="tech-chip"><i class="fa-solid fa-leaf" aria-hidden="true"></i> MongoDB</span>
+              <span class="tech-chip"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Mongoose</span>
+              <span class="tech-chip"><i class="fa-solid fa-bolt-lightning" aria-hidden="true"></i> Redis</span>
+              <span class="tech-chip"><i class="fa-solid fa-vector-square" aria-hidden="true"></i> Pinecone</span>
+              <span class="tech-chip"><i class="fa-solid fa-cubes-stacked" aria-hidden="true"></i> Vector Databases</span>
+            </div>
+            <div class="domain-footer-bar">
+              <span class="domain-footer-label">Amaliy tajriba</span>
+              <span class="production-badge">Production</span>
+            </div>
+          </article>
+
+          <!-- 5. DevOps & Cloud (10) -->
+          <article class="glass-card rim-light interactive-card skill-domain-card" data-skill-domain="devops" data-reveal>
+            <div class="domain-card-top">
+              <div class="domain-icon-wrap">
+                <span class="material-symbols-outlined" aria-hidden="true">cloud_done</span>
+              </div>
+              <span class="domain-count-pill">10 ta vosita</span>
+            </div>
+            <div>
+              <h3 class="domain-title">DevOps &amp; Bulut Infratuzilmasi</h3>
+              <p class="domain-desc">Konteynerlashtirish, orkestratsiya, doimiy integratsiya va xavfsiz cloud deploy</p>
+            </div>
+            <div class="domain-tools-grid">
+              <span class="tech-chip"><i class="fa-brands fa-docker" aria-hidden="true"></i> Docker</span>
+              <span class="tech-chip"><i class="fa-solid fa-dharmachakra" aria-hidden="true"></i> Kubernetes</span>
+              <span class="tech-chip"><i class="fa-solid fa-server" aria-hidden="true"></i> Nginx</span>
+              <span class="tech-chip"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub Actions</span>
+              <span class="tech-chip"><i class="fa-solid fa-infinity" aria-hidden="true"></i> CI/CD</span>
+              <span class="tech-chip"><i class="fa-brands fa-aws" aria-hidden="true"></i> AWS</span>
+              <span class="tech-chip"><i class="fa-brands fa-google" aria-hidden="true"></i> Google Cloud</span>
+              <span class="tech-chip"><i class="fa-solid fa-play" aria-hidden="true"></i> Vercel</span>
+              <span class="tech-chip"><i class="fa-solid fa-train-subway" aria-hidden="true"></i> Railway</span>
+              <span class="tech-chip"><i class="fa-brands fa-linux" aria-hidden="true"></i> Linux</span>
+            </div>
+            <div class="domain-footer-bar">
+              <span class="domain-footer-label">Amaliy tajriba</span>
+              <span class="production-badge">Production</span>
+            </div>
+          </article>
+
+          <!-- 6. Software Engineering & Security (10) -->
+          <article class="glass-card rim-light interactive-card skill-domain-card" data-skill-domain="engineering" data-reveal>
+            <div class="domain-card-top">
+              <div class="domain-icon-wrap">
+                <span class="material-symbols-outlined" aria-hidden="true">architecture</span>
+              </div>
+              <span class="domain-count-pill">10 ta amaliyot</span>
+            </div>
+            <div>
+              <h3 class="domain-title">Software Engineering &amp; Security</h3>
+              <p class="domain-desc">Tizim arxitekturasi, xavfsiz avtorizatsiya protokollari va muhandislik standartlari</p>
+            </div>
+            <div class="domain-tools-grid">
+              <span class="tech-chip"><i class="fa-solid fa-sitemap" aria-hidden="true"></i> System Design</span>
+              <span class="tech-chip"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i> Modular Architecture</span>
+              <span class="tech-chip"><i class="fa-solid fa-route" aria-hidden="true"></i> RESTful API Design</span>
+              <span class="tech-chip"><i class="fa-solid fa-key" aria-hidden="true"></i> JWT</span>
+              <span class="tech-chip"><i class="fa-solid fa-rotate" aria-hidden="true"></i> Refresh Tokens</span>
+              <span class="tech-chip"><i class="fa-solid fa-user-shield" aria-hidden="true"></i> RBAC</span>
+              <span class="tech-chip"><i class="fa-solid fa-satellite-dish" aria-hidden="true"></i> Webhooks</span>
+              <span class="tech-chip"><i class="fa-solid fa-table-columns" aria-hidden="true"></i> Database Design</span>
+              <span class="tech-chip"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git</span>
+              <span class="tech-chip"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</span>
+            </div>
+            <div class="domain-footer-bar">
+              <span class="domain-footer-label">Daraja</span>
+              <span class="production-badge">Senior Standard</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. SELECTED PROJECTS SECTION (#projects — 11 Bespoke UI Mockup Cards)
+         ======================================================================= -->
+    <section id="projects" class="section-block section-surface-band">
+      <div class="container">
+
+        <div class="section-header-split" data-reveal>
+          <div>
+            <span class="eyebrow-label" data-i18n="proj_eyebrow">SELECTED CASE STUDIES</span>
+            <h2 class="section-title" data-i18n="proj_title">Tanlangan Muhandislik Loyihalari</h2>
+          </div>
+
+          <div class="filter-tablist" role="group" aria-label="Loyihalar filtri">
+            <button type="button" class="filter-tab" data-project-filter="all" aria-pressed="true">
+              <span data-i18n="filter_all">Barchasi</span>
+              <span class="tab-count">11</span>
+            </button>
+            <button type="button" class="filter-tab" data-project-filter="ai" aria-pressed="false">
+              <span>AI / Agents</span>
+            </button>
+            <button type="button" class="filter-tab" data-project-filter="saas" aria-pressed="false">
+              <span>Full-Stack &amp; SaaS</span>
+            </button>
+            <button type="button" class="filter-tab" data-project-filter="ecommerce" aria-pressed="false">
+              <span>E-Commerce</span>
+            </button>
+            <button type="button" class="filter-tab" data-project-filter="edtech" aria-pressed="false">
+              <span>EdTech</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-showcase-grid">
+
+          <!-- 1. FLAGSHIP: SIROJBEK AI Agent -->
+          <article
+            class="glass-card project-showcase-card is-flagship"
+            data-project-cat="ai saas"
+            data-project-id="sirojbek_agent"
+            tabindex="0"
+            role="button"
+            aria-label="SIROJBEK AI Agent loyihasi tafsilotlarini ochish"
+            data-reveal
+          >
+            <div class="project-banner banner-agent">
+              <div class="banner-top-row">
+                <span class="project-domain-tag">FLAGSHIP &bull; AI AUTOMATION</span>
+              </div>
+              <div class="mockup-window" aria-hidden="true">
+                <div class="mockup-bar">
+                  <div class="mockup-dots"><span></span><span></span><span></span></div>
+                  <span class="mockup-route">agent.sirojbek.eng/workflows</span>
+                </div>
+                <div class="mockup-stage">
+                  <div class="mockup-glyph-group">
+                    <span class="mockup-icon-box"><span class="material-symbols-outlined">smart_toy</span></span>
+                    <div>
+                      <span class="mockup-metric-title">Autonomous Agent Pipeline</span>
+                      <span class="mockup-metric-sub">LLM + LangChain + Redis + Docker</span>
+                    </div>
+                  </div>
+                  <span class="project-monogram">SA</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">SIROJBEK AI Agent</h3>
+              <p class="project-summary">
+                Intellektual AI agentlar, LLM integratsiyalari, mijozlar bilan muloqot va lead boshqaruvi oqimlarini yagona modulli ekotizimga birlashtiruvchi biznes avtomatlashtirish platformasi.
+              </p>
+              <div class="project-card-bottom">
+                <div class="project-pills">
+                  <span class="stack-pill">Next.js</span>
+                  <span class="stack-pill">FastAPI</span>
+                  <span class="stack-pill">LangChain</span>
+                  <span class="stack-pill">PostgreSQL</span>
+                  <span class="stack-pill">Redis</span>
+                  <span class="stack-pill">Docker</span>
+                </div>
+                <span class="project-open-btn" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_outward</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Seller E-Commerce Platform -->
+          <article
+            class="glass-card project-showcase-card"
+            data-project-cat="saas ecommerce"
+            data-project-id="seller"
+            tabindex="0"
+            role="button"
+            aria-label="Seller E-Commerce Platform loyihasi tafsilotlarini ochish"
+            data-reveal
+          >
+            <div class="project-banner banner-seller">
+              <div class="banner-top-row">
+                <span class="project-domain-tag">Multi-Vendor Marketplace</span>
+              </div>
+              <div class="mockup-window" aria-hidden="true">
+                <div class="mockup-bar">
+                  <div class="mockup-dots"><span></span><span></span><span></span></div>
+                  <span class="mockup-route">seller.market/checkout</span>
+                </div>
+                <div class="mockup-stage">
+                  <div class="mockup-glyph-group">
+                    <span class="mockup-icon-box"><span class="material-symbols-outlined">storefront</span></span>
+                    <div>
+                      <span class="mockup-metric-title">Multi-Seller &amp; Payments</span>
+                      <span class="mockup-metric-sub">Stripe &bull; Payme &bull; SKU Engine</span>
+                    </div>
+                  </div>
+                  <span class="project-monogram">SE</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Seller E-Commerce Platform</h3>
+              <p class="project-summary">
+                Sotuvchi boshqaruv panellari, ombor va buyurtmalar oqimi hamda xalqaro/mahalliy Stripe va Payme to‘lovlari ulangan multi-vendor savdo tizimi.
+              </p>
+              <div class="project-card-bottom">
+                <div class="project-pills">
+                  <span class="stack-pill">Next.js</span>
+                  <span class="stack-pill">TypeScript</span>
+                  <span class="stack-pill">PostgreSQL</span>
+                  <span class="stack-pill">Stripe &amp; Payme</span>
+                </div>
+                <span class="project-open-btn" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_outward</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. AI-Powered Startup Platform -->
+          <article
+            class="glass-card project-showcase-card"
+            data-project-cat="ai saas"
+            data-project-id="startup_platform"
+            tabindex="0"
+            role="button"
+            aria-label="AI-Powered Startup Platform loyihasi tafsilotlarini ochish"
+            data-reveal
+          >
+            <div class="project-banner banner-startup">
+              <div class="banner-top-row">
+                <span class="project-domain-tag">Modular NestJS SaaS</span>
+              </div>
+              <div class="mockup-window" aria-hidden="true">
+                <div class="mockup-bar">
+                  <div class="mockup-dots"><span></span><span></span><span></span></div>
+                  <span class="mockup-route">api.startup.io/admin</span>
+                </div>
+                <div class="mockup-stage">
+                  <div class="mockup-glyph-group">
+                    <span class="mockup-icon-box"><span class="material-symbols-outlined">deployed_code</span></span>
+                    <div>
+                      <span class="mockup-metric-title">Modular Core &amp; Monitoring</span>
+                      <span class="mockup-metric-sub">NestJS &bull; Prisma &bull; Docker</span>
+                    </div>
+                  </div>
+                  <span class="project-monogram">AP</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AI-Powered Startup Platform</h3>
+              <p class="project-summary">
+                TypeScript, Next.js va NestJS asosida qurilgan modulli startap platformasi: autentifikatsiya, monitoring, admin tizimi va Docker konteynerlashtirish.
+              </p>
+              <div class="project-card-bottom">
+                <div class="project-pills">
+                  <span class="stack-pill">Next.js</span>
+                  <span class="stack-pill">NestJS</span>
+                  <span class="stack-pill">Prisma</span>
+                  <span class="stack-pill">Docker</span>
+                </div>
+                <span class="project-open-btn" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_outward</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Speke-UZ -->
+          <article
+            class="glass-card project-showcase-card"
+            data-project-cat="ai edtech"
+            data-project-id="speke"
+            tabindex="0"
+            role="button"
+            aria-label="Speke-UZ loyihasi tafsilotlarini ochish"
+            data-reveal
+          >
+            <div class="project-banner banner-speke">
+              <div class="banner-top-row">
+                <span class="project-domain-tag">AI / NLP EdTech</span>
+              </div>
+              <div class="mockup-window" aria-hidden="true">
+                <div class="mockup-bar">
+                  <div class="mockup-dots"><span></span><span></span><span></span></div>
+                  <span class="mockup-route">speke.uz/ai-speaking</span>
+                </div>
+                <div class="mockup-stage">
+                  <div class="mockup-glyph-group">
+                    <span class="mockup-icon-box"><span class="material-symbols-outlined">graphic_eq</span></span>
+                    <div>
+                      <span class="mockup-metric-title">Interactive Speaking AI</span>
+                      <span class="mockup-metric-sub">NLP Feedback &bull; Progress DB</span>
+                    </div>
+                  </div>
+                  <span class="project-monogram">SP</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Speke-UZ</h3>
+              <p class="project-summary">
+                AI/NLP yordamida til o‘rganish va interaktiv speaking amaliyotini taqdim etuvchi, progress nazoratiga ega ta’lim platformasi.
+              </p>
+              <div class="project-card-bottom">
+                <div class="project-pills">
+                  <span class="stack-pill">Next.js</span>
+                  <span class="stack-pill">TypeScript</span>
+                  <span class="stack-pill">PostgreSQL</span>
+                  <span class="stack-pill">AI / NLP</span>
+                </div>
+                <span class="project-open-btn" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_outward</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Flashcards UZ -->
+          <article
+            class="glass-card project-showcase-card"
+            data-project-cat="edtech saas"
+            data-project-id="flashcards"
+            tabindex="0"
+            role="button"
+            aria-label="Flashcards UZ loyihasi tafsilotlarini ochish"
+            data-reveal
+          >
+            <div class="project-banner banner-flashcards">
+              <div class="banner-top-row">
+                <span class="project-domain-tag">Interactive Learning</span>
+              </div>
+              <div class="mockup-window" aria-hidden="true">
+                <div class="mockup-bar">
+                  <div class="mockup-dots"><span></span><span></span><span></span></div>
+                  <span class="mockup-route">flashcards.uz/decks</span>
+                </div>
+                <div class="mockup-stage">
+                  <div class="mockup-glyph-group">
+                    <span class="mockup-icon-box"><span class="material-symbols-outlined">style</span></span>
+                    <div>
+                      <span class="mockup-metric-title">Smart Flashcard Decks</span>
+                      <span class="mockup-metric-sub">Auth &bull; Spaced Learning</span>
+                    </div>
+                  </div>
+                  <span class="project-monogram">FC</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Flashcards UZ</h3>
+              <p class="project-summary">
+                Raqamli interaktiv kartochkalar, tizimli o‘quv modullari va foydalanuvchi progressini kuzatishga mo‘ljallangan ta’lim platformasi.
+              </p>
+              <div class="project-card-bottom">
+                <div class="project-pills">
+                  <span class="stack-pill">Next.js</span>
+                  <span class="stack-pill">TypeScript</span>
+                  <span class="stack-pill">Node.js</span>
+                  <span class="stack-pill">PostgreSQL</span>
+                </div>
+                <span class="project-open-btn" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_outward</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. 21-ASR Website -->
+          <article
+            class="glass-card project-showcase-card"
+            data-project-cat="saas"
+            data-project-id="asr21"
+            tabindex="0"
+            role="button"
+            aria-label="21-ASR Website loyihasi tafsilotlarini ochish"
+            data-reveal
+          >
+            <div class="project-banner banner-asr">
+              <div class="banner-top-row">
+                <span class="project-domain-tag">Digital Media Platform</span>
+              </div>
+              <div class="mockup-window" aria-hidden="true">
+                <div class="mockup-bar">
+                  <div class="mockup-dots"><span></span><span></span><span></span></div>
+                  <span class="mockup-route">21-asr.uz/feed</span>
+                </div>
+                <div class="mockup-stage">
+                  <div class="mockup-glyph-group">
+                    <span class="mockup-icon-box"><span class="material-symbols-outlined">newspaper</span></span>
+                    <div>
+                      <span class="mockup-metric-title">Mobile-First &amp; SEO</span>
+                      <span class="mockup-metric-sub">High CWV &bull; Reusable UI</span>
+                    </div>
+                  </div>
+                  <span class="project-monogram">21</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">21-ASR Website</h3>
+              <p class="project-summary">
+                Mobile-first arxitektura, SEO-optimallashtirilgan sahifalar va qayta ishlatiluvchi React komponentlar asosidagi raqamli media platforma.
+              </p>
+              <div class="project-card-bottom">
+                <div class="project-pills">
+                  <span class="stack-pill">Next.js</span>
+                  <span class="stack-pill">React</span>
+                  <span class="stack-pill">Tailwind CSS</span>
+                  <span class="stack-pill">Node.js</span>
+                </div>
+                <span class="project-open-btn" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_outward</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Time Tracking Application -->
+          <article
+            class="glass-card project-showcase-card"
+            data-project-cat="saas"
+            data-project-id="time"
+            tabindex="0"
+            role="button"
+            aria-label="Time Tracking Application loyihasi tafsilotlarini ochish"
+            data-reveal
+          >
+            <div class="project-banner banner-time">
+              <div class="banner-top-row">
+                <span class="project-domain-tag">HR &amp; Workforce SaaS</span>
+              </div>
+              <div class="mockup-window" aria-hidden="true">
+                <div class="mockup-bar">
+                  <div class="mockup-dots"><span></span><span></span><span></span></div>
+                  <span class="mockup-route">tracker.app/analytics</span>
+                </div>
+                <div class="mockup-stage">
+                  <div class="mockup-glyph-group">
+                    <span class="mockup-icon-box"><span class="material-symbols-outlined">schedule</span></span>
+                    <div>
+                      <span class="mockup-metric-title">RBAC &amp; Work Analytics</span>
+                      <span class="mockup-metric-sub">JWT Security &bull; Reports</span>
+                    </div>
+                  </div>
+                  <span class="project-monogram">TT</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Time Tracking Application</h3>
+              <p class="project-summary">
+                JWT autentifikatsiya, RBAC ruxsatlar tizimi, xodimlar ish soatlari monitoringi hamda kengaytirilgan filtrlash va hisobotlar ilovasi.
+              </p>
+              <div class="project-card-bottom">
+                <div class="project-pills">
+                  <span class="stack-pill">React.js</span>
+                  <span class="stack-pill">Node.js</span>
+                  <span class="stack-pill">MongoDB</span>
+                  <span class="stack-pill">JWT &amp; RBAC</span>
+                </div>
+                <span class="project-open-btn" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_outward</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. AgroScan AI -->
+          <article
+            class="glass-card project-showcase-card"
+            data-project-cat="ai"
+            data-project-id="agro"
+            tabindex="0"
+            role="button"
+            aria-label="AgroScan AI loyihasi tafsilotlarini ochish"
+            data-reveal
+          >
+            <div class="project-banner banner-agro">
+              <div class="banner-top-row">
+                <span class="project-domain-tag">Computer Vision</span>
+              </div>
+              <div class="mockup-window" aria-hidden="true">
+                <div class="mockup-bar">
+                  <div class="mockup-dots"><span></span><span></span><span></span></div>
+                  <span class="mockup-route">agroscan.ai/detect</span>
+                </div>
+                <div class="mockup-stage">
+                  <div class="mockup-glyph-group">
+                    <span class="mockup-icon-box"><span class="material-symbols-outlined">center_focus_strong</span></span>
+                    <div>
+                      <span class="mockup-metric-title">YOLO Leaf Diagnostics</span>
+                      <span class="mockup-metric-sub">PyTorch &bull; OpenCV Vision</span>
+                    </div>
+                  </div>
+                  <span class="project-monogram">AS</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AgroScan AI</h3>
+              <p class="project-summary">
+                YOLO va kompyuter ko‘rishi yordamida o‘simlik barglaridagi kasalliklarni tasvirdan aniqlovchi va agrotexnik tavsiyalar beruvchi AI tizim.
+              </p>
+              <div class="project-card-bottom">
+                <div class="project-pills">
+                  <span class="stack-pill">YOLO</span>
+                  <span class="stack-pill">PyTorch</span>
+                  <span class="stack-pill">OpenCV</span>
+                  <span class="stack-pill">FastAPI</span>
+                </div>
+                <span class="project-open-btn" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_outward</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. Tamogoo -->
+          <article
+            class="glass-card project-showcase-card"
+            data-project-cat="ai saas"
+            data-project-id="tamogoo"
+            tabindex="0"
+            role="button"
+            aria-label="Tamogoo loyihasi tafsilotlarini ochish"
+            data-reveal
+          >
+            <div class="project-banner banner-tamogoo">
+              <div class="banner-top-row">
+                <span class="project-domain-tag">Vector RAG &amp; Agents</span>
+              </div>
+              <div class="mockup-window" aria-hidden="true">
+                <div class="mockup-bar">
+                  <div class="mockup-dots"><span></span><span></span><span></span></div>
+                  <span class="mockup-route">tamogoo.ai/rag-search</span>
+                </div>
+                <div class="mockup-stage">
+                  <div class="mockup-glyph-group">
+                    <span class="mockup-icon-box"><span class="material-symbols-outlined">psychology</span></span>
+                    <div>
+                      <span class="mockup-metric-title">Semantic Vector RAG</span>
+                      <span class="mockup-metric-sub">Pinecone &bull; LangChain</span>
+                    </div>
+                  </div>
+                  <span class="project-monogram">TG</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Tamogoo</h3>
+              <p class="project-summary">
+                Pinecone vektorli qidiruv, RAG arxitekturasi va avtonom AI agentlar asosida qurilgan kontekstga boy intellektual servis.
+              </p>
+              <div class="project-card-bottom">
+                <div class="project-pills">
+                  <span class="stack-pill">LangChain</span>
+                  <span class="stack-pill">RAG</span>
+                  <span class="stack-pill">Pinecone</span>
+                  <span class="stack-pill">Next.js</span>
+                </div>
+                <span class="project-open-btn" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_outward</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Kimyo-Lab -->
+          <article
+            class="glass-card project-showcase-card"
+            data-project-cat="edtech"
+            data-project-id="kimyo"
+            tabindex="0"
+            role="button"
+            aria-label="Kimyo-Lab loyihasi tafsilotlarini ochish"
+            data-reveal
+          >
+            <div class="project-banner banner-kimyo">
+              <div class="banner-top-row">
+                <span class="project-domain-tag">EdTech Simulation</span>
+              </div>
+              <div class="mockup-window" aria-hidden="true">
+                <div class="mockup-bar">
+                  <div class="mockup-dots"><span></span><span></span><span></span></div>
+                  <span class="mockup-route">kimyo-lab.uz/sim</span>
+                </div>
+                <div class="mockup-stage">
+                  <div class="mockup-glyph-group">
+                    <span class="mockup-icon-box"><span class="material-symbols-outlined">science</span></span>
+                    <div>
+                      <span class="mockup-metric-title">Virtual Reaction Lab</span>
+                      <span class="mockup-metric-sub">Interactive Chemistry</span>
+                    </div>
+                  </div>
+                  <span class="project-monogram">KL</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Kimyo-Lab</h3>
+              <p class="project-summary">
+                Kimyoviy reaksiyalar va laboratoriya tajribalarini xavfsiz veb-muhitda interaktiv simulyatsiya qiluvchi raqamli ta’lim platformasi.
+              </p>
+              <div class="project-card-bottom">
+                <div class="project-pills">
+                  <span class="stack-pill">Next.js</span>
+                  <span class="stack-pill">TypeScript</span>
+                  <span class="stack-pill">FastAPI</span>
+                  <span class="stack-pill">Tailwind</span>
+                </div>
+                <span class="project-open-btn" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_outward</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. Course Platformasi -->
+          <article
+            class="glass-card project-showcase-card"
+            data-project-cat="edtech ecommerce"
+            data-project-id="course"
+            tabindex="0"
+            role="button"
+            aria-label="Course Platformasi loyihasi tafsilotlarini ochish"
+            data-reveal
+          >
+            <div class="project-banner banner-course">
+              <div class="banner-top-row">
+                <span class="project-domain-tag">LMS &amp; Certification</span>
+              </div>
+              <div class="mockup-window" aria-hidden="true">
+                <div class="mockup-bar">
+                  <div class="mockup-dots"><span></span><span></span><span></span></div>
+                  <span class="mockup-route">lms.platform/courses</span>
+                </div>
+                <div class="mockup-stage">
+                  <div class="mockup-glyph-group">
+                    <span class="mockup-icon-box"><span class="material-symbols-outlined">school</span></span>
+                    <div>
+                      <span class="mockup-metric-title">Video LMS &amp; Certificates</span>
+                      <span class="mockup-metric-sub">Streaming &bull; Quizzes</span>
+                    </div>
+                  </div>
+                  <span class="project-monogram">CP</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Course Platformasi</h3>
+              <p class="project-summary">
+                Video kurslar oqimi, interaktiv testlar, o‘quvchilar progressi, to‘lov shlyuzlari va avtomatik sertifikatlash LMS portali.
+              </p>
+              <div class="project-card-bottom">
+                <div class="project-pills">
+                  <span class="stack-pill">Next.js</span>
+                  <span class="stack-pill">Prisma</span>
+                  <span class="stack-pill">PostgreSQL</span>
+                  <span class="stack-pill">Docker</span>
+                </div>
+                <span class="project-open-btn" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_outward</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         6. SERVICES SECTION (#services — Numbered Blueprint Cards)
+         ======================================================================= -->
+    <section id="services" class="section-block">
+      <div class="container">
+
+        <div class="section-header-center" data-reveal>
+          <span class="eyebrow-label" data-i18n="serv_eyebrow">ENGINEERING SERVICES</span>
+          <h2 class="section-title" data-i18n="serv_title">Muhandislik va Ishlanma Xizmatlari</h2>
+          <p class="section-subtitle" data-i18n="serv_sub">
+            G‘oyadan boshlab to‘liq ishlaydigan dasturiy mahsulotgacha bo‘lgan barcha bosqichlarda Senior darajadagi yordam.
+          </p>
+        </div>
+
+        <div class="services-bento-grid">
+
+          <article class="glass-card rim-light interactive-card service-bento-card" data-reveal>
+            <div class="service-top-bar">
+              <div class="service-glyph"><span class="material-symbols-outlined" aria-hidden="true">code_blocks</span></div>
+              <span class="service-index-num">01</span>
+            </div>
+            <h3 class="service-card-title">Full-Stack Veb Ilovalar</h3>
+            <p class="service-card-copy">
+              Tez yuklanuvchi, zamonaviy va moslashuvchan veb-platformalar, SaaS tizimlar hamda boshqaruv panellari. Next.js, React va TypeScript asosida mukammal UX.
+            </p>
+            <div class="service-pills-row">
+              <span class="stack-pill">Next.js</span>
+              <span class="stack-pill">React</span>
+              <span class="stack-pill">TypeScript</span>
+              <span class="stack-pill">Tailwind CSS</span>
+            </div>
+          </article>
+
+          <article class="glass-card rim-light interactive-card service-bento-card" data-reveal>
+            <div class="service-top-bar">
+              <div class="service-glyph"><span class="material-symbols-outlined" aria-hidden="true">dns</span></div>
+              <span class="service-index-num">02</span>
+            </div>
+            <h3 class="service-card-title">Backend va API Arxitekturasi</h3>
+            <p class="service-card-copy">
+              Tirbandlikka chidamli RESTful va WebSocket API lar, modulli arxitektura, JWT/RBAC xavfsiz autentifikatsiya hamda PostgreSQL, MongoDB va Redis integratsiyasi.
+            </p>
+            <div class="service-pills-row">
+              <span class="stack-pill">Node.js</span>
+              <span class="stack-pill">NestJS</span>
+              <span class="stack-pill">FastAPI</span>
+              <span class="stack-pill">PostgreSQL</span>
+            </div>
+          </article>
+
+          <article class="glass-card rim-light interactive-card service-bento-card" data-reveal>
+            <div class="service-top-bar">
+              <div class="service-glyph"><span class="material-symbols-outlined" aria-hidden="true">smart_toy</span></div>
+              <span class="service-index-num">03</span>
+            </div>
+            <h3 class="service-card-title">AI Agentlar va Avtomatlashtirish</h3>
+            <p class="service-card-copy">
+              Biznesingizning takrorlanuvchi jarayonlari va lead boshqaruvini avtomatlashtiruvchi aqlli AI agentlar, LLM integratsiyalari va vektorli RAG tizimlari.
+            </p>
+            <div class="service-pills-row">
+              <span class="stack-pill">LangChain</span>
+              <span class="stack-pill">LLM APIs</span>
+              <span class="stack-pill">RAG</span>
+              <span class="stack-pill">Pinecone</span>
+            </div>
+          </article>
+
+          <article class="glass-card rim-light interactive-card service-bento-card" data-reveal>
+            <div class="service-top-bar">
+              <div class="service-glyph"><span class="material-symbols-outlined" aria-hidden="true">send</span></div>
+              <span class="service-index-num">04</span>
+            </div>
+            <h3 class="service-card-title">Telegram Botlar &amp; Xizmatlar</h3>
+            <p class="service-card-copy">
+              Mijozlarga xizmat ko‘rsatish, buyurtma va to‘lov qabul qilish, Webhooks va ma’lumotlar bazasi bilan bog‘langan yuqori yuklamali Telegram bot ekotizimlari.
+            </p>
+            <div class="service-pills-row">
+              <span class="stack-pill">Python</span>
+              <span class="stack-pill">Node.js</span>
+              <span class="stack-pill">Webhooks</span>
+              <span class="stack-pill">PostgreSQL</span>
+            </div>
+          </article>
+
+          <article class="glass-card rim-light interactive-card service-bento-card" data-reveal>
+            <div class="service-top-bar">
+              <div class="service-glyph"><span class="material-symbols-outlined" aria-hidden="true">shopping_cart</span></div>
+              <span class="service-index-num">05</span>
+            </div>
+            <h3 class="service-card-title">E-Commerce va To‘lov Integratsiyalari</h3>
+            <p class="service-card-copy">
+              Ko‘p sotuvchili onlayn do‘konlar, sotuvchi kabineti hamda Stripe, Payme, Click va Uzum to‘lov shlyuzlarini tranzaksion xavfsizlik bilan ulash.
+            </p>
+            <div class="service-pills-row">
+              <span class="stack-pill">Stripe</span>
+              <span class="stack-pill">Payme</span>
+              <span class="stack-pill">Click</span>
+              <span class="stack-pill">Uzum</span>
+            </div>
+          </article>
+
+          <article class="glass-card rim-light interactive-card service-bento-card" data-reveal>
+            <div class="service-top-bar">
+              <div class="service-glyph"><span class="material-symbols-outlined" aria-hidden="true">rocket_launch</span></div>
+              <span class="service-index-num">06</span>
+            </div>
+            <h3 class="service-card-title">Deploy va DevOps Xizmatlari</h3>
+            <p class="service-card-copy">
+              Linux serverlarni sozlash, Docker va Kubernetes konteynerlashtirish, GitHub Actions CI/CD avtomatlashtirish, Nginx/SSL va cloud monitoring.
+            </p>
+            <div class="service-pills-row">
+              <span class="stack-pill">Docker</span>
+              <span class="stack-pill">Nginx</span>
+              <span class="stack-pill">GitHub Actions</span>
+              <span class="stack-pill">AWS / GCP</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         7. EDUCATION & CONTINUOUS LEARNING (#education)
+         ======================================================================= -->
+    <section id="education" class="section-block section-surface-band">
+      <div class="container">
+
+        <div class="section-header-center" data-reveal>
+          <span class="eyebrow-label" data-i18n="edu_eyebrow">EDUCATION &amp; DEVELOPMENT</span>
+          <h2 class="section-title" data-i18n="edu_title">Ta’lim va Kasbiy Rivojlanish</h2>
+          <p class="section-subtitle" data-i18n="edu_sub">
+            Amaliy muhandislik maktablari, sun’iy intellekt dasturlari va xalqaro platformalardagi uzluksiz kasbiy rivojlanish.
+          </p>
+        </div>
+
+        <div class="edu-bento-grid">
+          <article class="glass-card interactive-card edu-card" data-reveal>
+            <div class="edu-card-header">
+              <span class="edu-badge-icon"><span class="material-symbols-outlined" aria-hidden="true">terminal</span></span>
+              <span class="edu-type-tag">IT ACADEMY</span>
+            </div>
+            <h3 class="edu-org-name">Mohirdev</h3>
+            <span class="edu-program">Software Development &amp; IT Training</span>
+            <p class="edu-desc">Zamonaviy dasturiy injiniring, amaliy dasturlash va sanoat standartlariga yo‘naltirilgan texnologiyalar bo‘yicha amaliy ta’lim.</p>
+          </article>
+
+          <article class="glass-card interactive-card edu-card" data-reveal>
+            <div class="edu-card-header">
+              <span class="edu-badge-icon"><span class="material-symbols-outlined" aria-hidden="true">psychology</span></span>
+              <span class="edu-type-tag">AI EDUCATION</span>
+            </div>
+            <h3 class="edu-org-name">Ustoz AI</h3>
+            <span class="edu-program">Artificial Intelligence &amp; Technology</span>
+            <p class="edu-desc">Zamonaviy sun’iy intellekt texnologiyalari, AI vositalari, biznes jarayonlarini avtomatlashtirish va amaliy AI yechimlar qurish.</p>
+          </article>
+
+          <article class="glass-card interactive-card edu-card" data-reveal>
+            <div class="edu-card-header">
+              <span class="edu-badge-icon"><span class="material-symbols-outlined" aria-hidden="true">developer_mode_tv</span></span>
+              <span class="edu-type-tag">ENGINEERING</span>
+            </div>
+            <h3 class="edu-org-name">SAMMI</h3>
+            <span class="edu-program">Software Development Training</span>
+            <p class="edu-desc">Full-Stack veb-dasturlash, TypeScript ekotizimi va zamonaviy dasturiy ta’minot muhandisligi bo‘yicha amaliy tayyorgarlik.</p>
+          </article>
+
+          <article class="glass-card interactive-card edu-card" data-reveal>
+            <div class="edu-card-header">
+              <span class="edu-badge-icon"><span class="material-symbols-outlined" aria-hidden="true">school</span></span>
+              <span class="edu-type-tag">GLOBAL COURSEWORK</span>
+            </div>
+            <h3 class="edu-org-name">Coursera</h3>
+            <span class="edu-program">CS, AI, ML &amp; Cloud Engineering</span>
+            <p class="edu-desc">Computer Science, Software Engineering, Artificial Intelligence, Machine Learning va Cloud Technologies kurslari.</p>
+          </article>
+
+          <article class="glass-card interactive-card edu-card" data-reveal>
+            <div class="edu-card-header">
+              <span class="edu-badge-icon"><span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span></span>
+              <span class="edu-type-tag">SPECIALIZATION</span>
+            </div>
+            <h3 class="edu-org-name">Udemy</h3>
+            <span class="edu-program">Full-Stack, Backend, DevOps &amp; AI</span>
+            <p class="edu-desc">Full-Stack Development, Backend Engineering, DevOps, Cloud Technologies va Artificial Intelligence texnik dasturlari.</p>
+          </article>
+
+          <article class="glass-card interactive-card edu-card" data-reveal>
+            <div class="edu-card-header">
+              <span class="edu-badge-icon"><span class="material-symbols-outlined" aria-hidden="true">hub</span></span>
+              <span class="edu-type-tag">R&amp;D FOCUS</span>
+            </div>
+            <h3 class="edu-org-name">Distributed &amp; AI Systems</h3>
+            <span class="edu-program">Continuous Architecture Research</span>
+            <p class="edu-desc">Taqsimlangan tizimlar, yuqori yuklamali ma’lumotlar bazalari, avtonom AI agentlar va kengayuvchan bulutli arxitektura.</p>
+          </article>
+        </div>
+
+        <div class="glass-card rim-light learning-banner-card" data-reveal>
+          <div class="learning-banner-top">
+            <span class="eyebrow-label">CONTINUOUS LEARNING &amp; RESEARCH</span>
+            <span class="production-badge">Active Growth</span>
+          </div>
+          <div class="domain-tools-grid">
+            <span class="tech-chip">System Design</span>
+            <span class="tech-chip">Full-Stack Engineering</span>
+            <span class="tech-chip">Backend Architecture</span>
+            <span class="tech-chip">AI / ML</span>
+            <span class="tech-chip">LLMs</span>
+            <span class="tech-chip">AI Agents</span>
+            <span class="tech-chip">RAG</span>
+            <span class="tech-chip">DevOps</span>
+            <span class="tech-chip">Cloud Computing</span>
+            <span class="tech-chip">Databases</span>
+            <span class="tech-chip">Distributed Systems</span>
+            <span class="tech-chip">Software Architecture</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         8. CONTACT SPLIT SECTION (#contact)
+         ======================================================================= -->
+    <section id="contact" class="section-block">
+      <div class="container">
+
+        <div class="glass-card rim-light contact-master-card" data-reveal>
+
+          <div class="contact-left-pane">
+            <div>
+              <span class="eyebrow-label" data-i18n="contact_eyebrow">DIRECT CONTACT</span>
+              <h2 class="contact-headline" data-i18n="contact_title">Keling, birgalikda yuqori darajadagi mahsulot yaratamiz.</h2>
+              <p class="contact-subcopy" data-i18n="contact_sub">
+                Kompaniyangiz uchun Senior Full-Stack / AI muhandis izlayapsizmi yoki yangi SaaS, E-Commerce va AI Agent platforma qurmoqchimisiz? Bevosita bog‘laning.
+              </p>
+            </div>
+
+            <div class="contact-rows-list">
+              <div class="contact-row-item">
+                <div class="contact-row-main">
+                  <span class="contact-circle-icon" aria-hidden="true">
+                    <span class="material-symbols-outlined">call</span>
+                  </span>
+                  <div>
+                    <span class="contact-meta-label">TELEFON / TELEGRAM</span>
+                    <a href="tel:+998908881606" class="contact-meta-value">+998 90 888 16 06</a>
+                  </div>
+                </div>
+                <button type="button" class="copy-icon-btn" data-copy="+998908881606" aria-label="Telefon raqamni nusxalash" title="Nusxalash">
+                  <span class="material-symbols-outlined" aria-hidden="true">content_copy</span>
+                </button>
+              </div>
+
+              <div class="contact-row-item">
+                <div class="contact-row-main">
+                  <span class="contact-circle-icon" aria-hidden="true">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <span class="contact-meta-label">GITHUB</span>
+                    <a href="https://github.com/sirojbekmuxtorov2006" target="_blank" rel="noopener noreferrer" class="contact-meta-value">github.com/sirojbekmuxtorov2006</a>
+                  </div>
+                </div>
+                <button type="button" class="copy-icon-btn" data-copy="https://github.com/sirojbekmuxtorov2006" aria-label="GitHub havolasini nusxalash" title="Nusxalash">
+                  <span class="material-symbols-outlined" aria-hidden="true">content_copy</span>
+                </button>
+              </div>
+
+              <div class="contact-row-item">
+                <div class="contact-row-main">
+                  <span class="contact-circle-icon" aria-hidden="true">
+                    <span class="material-symbols-outlined">location_on</span>
+                  </span>
+                  <div>
+                    <span class="contact-meta-label">MANZIL</span>
+                    <span class="contact-meta-value">Samarkand, Uzbekistan &bull; Remote</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-right-pane">
+            <form id="contactForm" class="contact-form">
+              <div class="form-two-col">
+                <div class="field-group">
+                  <label for="senderName" class="field-label" data-i18n="form_name">ISMINGIZ</label>
+                  <input type="text" id="senderName" name="name" class="field-input" placeholder="Ismingiz yoki kompaniya nomi" autocomplete="name" required>
+                </div>
+
+                <div class="field-group">
+                  <label for="senderContact" class="field-label" data-i18n="form_contact">TELEFON YOKI TELEGRAM</label>
+                  <input type="text" id="senderContact" name="contact" class="field-input" placeholder="+998... yoki @username" required>
+                </div>
+              </div>
+
+              <div class="form-two-col">
+                <div class="field-group">
+                  <label for="serviceType" class="field-label" data-i18n="form_type">HAMKORLIK YO‘NALISHI</label>
+                  <select id="serviceType" name="service" class="field-input">
+                    <option value="AI Agentlar va Avtomatlashtirish">AI Agentlar va Biznes Avtomatlashtirish</option>
+                    <option value="Full-Stack Veb Ilovalar">Full-Stack Veb / SaaS Ilova</option>
+                    <option value="Backend va API Arxitekturasi">Backend va API Arxitekturasi</option>
+                    <option value="E-Commerce va To‘lov Integratsiyalari">E-Commerce va To‘lov (Stripe/Payme/Click/Uzum)</option>
+                    <option value="Deploy va DevOps Xizmatlari">DevOps, Docker va Cloud Deploy</option>
+                    <option value="Senior Full-Stack / AI Role">Jamoaga taklif (Full-Time / Contract)</option>
+                  </select>
+                </div>
+
+                <div class="field-group">
+                  <label for="projectBudget" class="field-label" data-i18n="form_budget">BYUDJET / FORMAT</label>
+                  <input type="text" id="projectBudget" name="budget" class="field-input" placeholder="masalan, Project-based yoki Full-time">
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="projectDetails" class="field-label" data-i18n="form_msg">LOYIHANGIZ YOKI TAKLIFINGIZ...</label>
+                <textarea id="projectDetails" name="message" class="field-input" placeholder="Loyiha maqsadi, texnik talablar va muddatlar haqida qisqacha yozing..." required></textarea>
+              </div>
+
+              <button type="submit" id="submitBtn" class="btn-primary submit-full-btn">
+                <span data-i18n="form_submit">Xabar yuborish</span>
+                <span class="material-symbols-outlined" aria-hidden="true">send</span>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div class="footer-left">
+        <a href="#home" class="brand-emblem" aria-label="Yuqoriga qaytish">SM</a>
+        <p class="footer-copy">&copy; 2026 Sirojbek Muxtorov &bull; Samarkand, Uzbekistan.</p>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#home" data-i18n="nav_home">Asosiy</a></li>
+        <li><a href="#about" data-i18n="nav_about">Haqimda</a></li>
+        <li><a href="#experience" data-i18n="nav_exp">Tajriba</a></li>
+        <li><a href="#skills" data-i18n="nav_skills">Stack</a></li>
+        <li><a href="#projects" data-i18n="nav_projects">Loyihalar</a></li>
+        <li><a href="https://github.com/sirojbekmuxtorov2006" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
+
+      <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="Sahifa yuqorisiga chiqish" title="Yuqoriga chiqish">
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       1. PROJECT CASE-STUDY MODAL (<dialog id="projectModal" closedby="any">)
+       ========================================================================= -->
+  <dialog id="projectModal" class="project-dialog" closedby="any" aria-labelledby="modalTitle">
+    <div id="modalBanner" class="dialog-banner banner-agent">
+      <span id="modalMonogram" class="dialog-monogram">SA</span>
+      <button type="button" id="modalCloseBtn" class="dialog-close-btn" aria-label="Oynani yopish">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <div class="dialog-content">
+      <span id="modalCategory" class="dialog-category">FLAGSHIP &bull; AI AUTOMATION</span>
+      <h3 id="modalTitle" class="dialog-title">SIROJBEK AI Agent</h3>
+      <p id="modalDesc" class="dialog-desc"></p>
+      <ul id="modalHighlights" class="dialog-highlights"></ul>
+      <div id="modalStack" class="service-pills-row"></div>
+      <div class="dialog-actions">
+        <a href="#contact" id="modalOrderCta" class="btn-primary">
+          <span>Shunga o‘xshash tizim buyurtma qilish</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- =========================================================================
+       2. EXECUTIVE PRINTABLE SENIOR CV MODAL (<dialog id="cvModal" closedby="any">)
+       ========================================================================= -->
+  <dialog id="cvModal" class="cv-dialog" closedby="any" aria-labelledby="cvDocName">
+    <div class="cv-modal-toolbar">
+      <span class="cv-toolbar-title">EXECUTIVE CURRICULUM VITAE &bull; SIROJBEK MUXTOROV</span>
+      <div class="cv-toolbar-actions">
+        <button type="button" id="printCvBtn" class="btn-primary btn-compact">
+          <span class="material-symbols-outlined" aria-hidden="true">print</span>
+          <span data-i18n="cv_print_btn">PDF saqlash / Chop etish</span>
+        </button>
+        <button type="button" id="closeCvModalBtn" class="dialog-close-btn" aria-label="CV oynasini yopish">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="cv-document-body">
+      <header class="cv-doc-header">
+        <div>
+          <h2 id="cvDocName" class="cv-doc-name">SIROJBEK MUXTOROV</h2>
+          <div class="cv-doc-role">FULL-STACK SOFTWARE ENGINEER | AI/ML &amp; AUTOMATION ENGINEER</div>
+        </div>
+        <div class="cv-doc-contacts">
+          <div>Samarkand, Uzbekistan</div>
+          <div>Phone: +998 90 888 16 06</div>
+          <div>GitHub: github.com/sirojbekmuxtorov2006</div>
+        </div>
+      </header>
+
+      <section>
+        <h3 class="cv-sec-heading">PROFESSIONAL SUMMARY</h3>
+        <p>
+          Full-Stack Software Engineer specializing in modern web applications, backend systems, AI-powered products, and business automation. Experienced in developing scalable applications using Next.js, React, TypeScript, Node.js, NestJS, Python, FastAPI, PostgreSQL, and MongoDB. Strong knowledge of REST API development, modular software architecture, authentication and authorization (JWT, Refresh Tokens, RBAC), database design, payment integrations (Stripe, Payme, Click, Uzum), AI agents, workflow automation, Docker, CI/CD, and cloud deployment across the complete SDLC.
+        </p>
+      </section>
+
+      <section>
+        <h3 class="cv-sec-heading">TECHNICAL SKILLS</h3>
+        <ul class="cv-compact-list">
+          <li><strong>Frontend:</strong> Next.js &bull; React.js &bull; TypeScript &bull; JavaScript &bull; Tailwind CSS &bull; shadcn/ui &bull; Redux Toolkit &bull; TanStack Query &bull; Responsive Design</li>
+          <li><strong>Backend:</strong> Node.js &bull; NestJS &bull; Express.js &bull; Python &bull; FastAPI &bull; Django &bull; PHP &bull; Laravel &bull; REST APIs &bull; WebSockets</li>
+          <li><strong>AI / Machine Learning:</strong> AI Agents &bull; LLM Applications &bull; LangChain &bull; Hugging Face &bull; PyTorch &bull; TensorFlow &bull; NLP &bull; Computer Vision &bull; YOLO &bull; OpenCV &bull; RAG &bull; Vector Search</li>
+          <li><strong>Databases:</strong> PostgreSQL &bull; Prisma ORM &bull; MongoDB &bull; Mongoose &bull; Redis &bull; Pinecone &bull; Vector Databases</li>
+          <li><strong>DevOps &amp; Cloud:</strong> Docker &bull; Kubernetes &bull; Nginx &bull; GitHub Actions &bull; CI/CD &bull; AWS &bull; Google Cloud Platform &bull; Vercel &bull; Railway &bull; Linux</li>
+          <li><strong>Software Engineering:</strong> RESTful API Design &bull; Modular Architecture &bull; System Design &bull; JWT &bull; Refresh Tokens &bull; RBAC &bull; Webhooks &bull; Database Design &bull; Git &bull; GitHub</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3 class="cv-sec-heading">PROFESSIONAL EXPERIENCE</h3>
+
+        <div class="cv-exp-item">
+          <div class="cv-exp-line"><strong>Freelance Full-Stack Developer</strong><span>Remote | 2023 — Present</span></div>
+          <ul class="cv-compact-list">
+            <li>Develop custom full-stack web apps, SaaS platforms, CMS, dashboards, and e-commerce systems using Next.js, Node.js, NestJS, Python, and FastAPI.</li>
+            <li>Integrate Stripe, Payme, Click, and Uzum payment gateways; build Telegram bots, AI automation tools, RBAC auth, and Docker/Cloud deployments.</li>
+          </ul>
+        </div>
+
+        <div class="cv-exp-item">
+          <div class="cv-exp-line"><strong>Full-Stack Developer — Startup</strong><span>Remote</span></div>
+          <ul class="cv-compact-list">
+            <li>Developed modern full-stack applications with Next.js, TypeScript, NestJS, PostgreSQL, and Prisma ORM; designed modular RESTful APIs.</li>
+            <li>Implemented JWT, refresh tokens, and RBAC security; built responsive admin dashboards and containerized services with Docker.</li>
+          </ul>
+        </div>
+
+        <div class="cv-exp-item">
+          <div class="cv-exp-line"><strong>Full-Stack Developer — Flashcards UZ</strong><span>Uzbekistan</span></div>
+          <ul class="cv-compact-list">
+            <li>Built interactive digital flashcards UI, backend APIs, user authentication, and PostgreSQL schemas for learning content and user progress.</li>
+          </ul>
+        </div>
+
+        <div class="cv-exp-item">
+          <div class="cv-exp-line"><strong>DevOps / Software Engineering — IT Center</strong><span>Uzbekistan</span></div>
+          <ul class="cv-compact-list">
+            <li>Configured Linux environments, Docker containerization, Nginx reverse-proxy servers, Git/GitHub workflows, and automated CI/CD pipelines.</li>
+          </ul>
+        </div>
+
+        <div class="cv-exp-item">
+          <div class="cv-exp-line"><strong>SMM &amp; Web Developer — 21-ASR</strong><span>Uzbekistan</span></div>
+          <ul class="cv-compact-list">
+            <li>Developed mobile-first landing pages, reusable UI components, cross-device responsive layouts, and digital growth workflows.</li>
+          </ul>
+        </div>
+
+        <div class="cv-exp-item">
+          <div class="cv-exp-line"><strong>Software Developer — Meteor</strong><span>Uzbekistan</span></div>
+          <ul class="cv-compact-list">
+            <li>Implemented frontend/backend features, integrated REST APIs and databases, and contributed to debugging, testing, and optimization.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h3 class="cv-sec-heading">SELECTED PROJECTS</h3>
+        <ul class="cv-compact-list">
+          <li><strong>SIROJBEK AI Agent:</strong> AI-Powered Business Automation Platform (Next.js, TypeScript, Python, FastAPI, PostgreSQL, Redis, LLM APIs, LangChain, Docker).</li>
+          <li><strong>Seller E-Commerce Platform:</strong> Multi-Vendor E-Commerce System with seller dashboards &amp; Stripe/Payme payments (Next.js, TypeScript, Node.js, PostgreSQL).</li>
+          <li><strong>AI-Powered Startup Platform:</strong> Modular SaaS architecture with auth, monitoring &amp; Docker (Next.js, NestJS, PostgreSQL, Prisma, Docker).</li>
+          <li><strong>Speke-UZ:</strong> AI-Assisted Language Learning &amp; Speaking Platform (Next.js, TypeScript, Node.js, PostgreSQL, AI/NLP).</li>
+          <li><strong>Flashcards UZ:</strong> Interactive Digital Flashcards &amp; Progress Tracking Platform (Next.js, TypeScript, Node.js, PostgreSQL).</li>
+          <li><strong>21-ASR Website:</strong> Digital Content &amp; Social Media Platform (Next.js, React, TypeScript, Tailwind CSS, Node.js).</li>
+          <li><strong>Time Tracking Application:</strong> Employee Working-Hour Tracking with JWT &amp; RBAC (React.js, Node.js, MongoDB, JWT).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3 class="cv-sec-heading">EDUCATION, CONTINUOUS LEARNING &amp; LANGUAGES</h3>
+        <ul class="cv-compact-list">
+          <li><strong>Education &amp; Training:</strong> Mohirdev (Software Development) &bull; Ustoz AI (AI &amp; Automation) &bull; SAMMI (Software Engineering) &bull; Coursera &amp; Udemy (CS, Full-Stack, DevOps, Cloud &amp; ML).</li>
+          <li><strong>Languages:</strong> Uzbek — Native &bull; English — B2 / Upper-Intermediate &bull; Russian — Professional Working Proficiency.</li>
+        </ul>
+      </section>
+    </div>
+  </dialog>
+
+  <!-- Clipboard / Action Toast -->
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite">
+    <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+    <span id="toastMessage">Nusxalandi!</span>
+  </div>
+
+  <!-- Interactive JavaScript -->
+  <script src="assets/js/main.js"></script>
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+  <script src="assets/js/section-fx.js"></script>
+  <script type="module" src="assets/js/three-scene.js"></script>
+  <script type="module" src="assets/js/three-ambient.js"></script>
+</body>
+</html>
