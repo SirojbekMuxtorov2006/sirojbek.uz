@@ -57,30 +57,4 @@
     update();
   }
 
-  /* 4. Count-up for numeric badges ("9 ta vosita", "58") */
-  if (!reduced) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((en) => {
-        if (!en.isIntersecting) return;
-        io.unobserve(en.target);
-        const el = en.target;
-        const target = parseInt(el.dataset.count, 10);
-        const t0 = performance.now();
-        const tick = (t) => {
-          const k = Math.min(1, (t - t0) / 900);
-          const v = Math.round(target * (1 - Math.pow(1 - k, 3)));
-          el.textContent = el.dataset.tpl.replace('{n}', v);
-          if (k < 1) requestAnimationFrame(tick);
-        };
-        requestAnimationFrame(tick);
-      });
-    }, { threshold: 0.6 });
-    document.querySelectorAll('.domain-count-pill, .tab-count').forEach((el) => {
-      const m = el.textContent.match(/\d+/);
-      if (!m || el.querySelector('*')) return;
-      el.dataset.count = m[0];
-      el.dataset.tpl = el.textContent.replace(m[0], '{n}');
-      io.observe(el);
-    });
-  }
 })();

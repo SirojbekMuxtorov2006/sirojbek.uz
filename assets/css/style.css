@@ -3205,21 +3205,6 @@
   /* Ghost index numeral behind each section heading */
   :is(#experience, #skills, #projects, #services, #education) .section-header-center,
   :is(#experience, #skills, #projects, #services, #education) .section-header { position: relative; }
-  :is(#experience, #skills, #projects, #services, #education)[data-index] .container::before {
-    content: attr(data-index);
-    position: absolute;
-    inset-block-start: -1.2rem;
-    inset-inline-end: var(--gutter);
-    font-family: var(--font-display);
-    font-weight: 800;
-    font-size: clamp(5rem, 4rem + 8vw, 11rem);
-    line-height: 1;
-    letter-spacing: -0.04em;
-    color: transparent;
-    -webkit-text-stroke: 1px rgba(96, 165, 250, 0.16);
-    pointer-events: none;
-    user-select: none;
-  }
   :is(#experience, #skills, #projects, #services, #education) .container { position: relative; }
 
   /* Gradient accent bar under every section title */
@@ -3286,4 +3271,21 @@
   main, .site-footer { position: relative; z-index: 1; }
   .site-header { z-index: 100; }
   @media (max-width: 767px) { .ambient-canvas { display: none; } }
+}
+
+/* Typography & surface corrections */
+@layer utilities {
+  .section-header-center { max-inline-size: 58rem; }
+  .section-title { letter-spacing: -0.025em; line-height: 1.18; }
+  .section-subtitle { text-wrap: balance; max-inline-size: 62ch; }
+  /* let the ambient 3D layer show through the bands */
+  .section-surface-band {
+    background: linear-gradient(180deg, rgba(9, 17, 36, 0.55) 0%, rgba(5, 10, 22, 0.7) 100%);
+  }
+  .ambient-canvas.is-ready { opacity: 0.8; }
+  .service-index-num { color: var(--text-muted); font-size: 0.8125rem; }
+}
+
+@layer utilities {
+  .about-grid { grid-template-columns: minmax(0, 60rem); justify-content: center; }
 }

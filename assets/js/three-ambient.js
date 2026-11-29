@@ -21,14 +21,14 @@ if (canvas && innerWidth >= 768) {
       new THREE.TetrahedronGeometry(1, 0), new THREE.TorusGeometry(0.8, 0.22, 8, 20),
       new THREE.BoxGeometry(1.2, 1.2, 1.2),
     ];
-    const mats = palette.map((c) => new THREE.MeshBasicMaterial({ color: c, wireframe: true, transparent: true, opacity: 0.5 }));
+    const mats = palette.map((c) => new THREE.MeshBasicMaterial({ color: c, wireframe: true, transparent: true, opacity: 0.7 }));
     const shapes = [];
-    for (let i = 0; i < 14; i++) {
+    for (let i = 0; i < 18; i++) {
       const m = new THREE.Mesh(geos[i % geos.length], mats[i % mats.length]);
       const side = i % 2 ? 1 : -1;
       m.userData = {
-        baseY: (Math.random() - 0.5) * 30,         // spread across scroll depth
-        x: side * (7 + Math.random() * 6),          // keep to the edges
+        baseY: (Math.random() - 0.5) * 44,         // spread across scroll depth
+        x: side * (9 + Math.random() * 5),          // keep to the edges
         z: -2 - Math.random() * 6,
         s: 0.6 + Math.random() * 1.1,
         spin: new THREE.Vector3(Math.random(), Math.random(), Math.random()).multiplyScalar(0.004),
