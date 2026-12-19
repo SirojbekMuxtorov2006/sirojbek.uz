@@ -14,26 +14,48 @@
     sec.querySelectorAll('.glass-card').forEach((card, n) => card.style.setProperty('--i', n % 6));
   });
 
-  /* 2. 3D tilt on cards (desktop pointers only) */
+  /* 2. 3D tilt & cursor spotlight on cards (desktop pointers only) */
   if (finePointer && !reduced) {
     sections.forEach((sec) => {
       sec.querySelectorAll('.glass-card').forEach((card) => {
         if (card.classList.contains('timeline-entry')) return; // keep long text cards steady
+        const isProject = card.classList.contains('project-showcase-card');
+        const isSkill = card.classList.contains('skill-domain-card');
+        const hasSpotlight = isProject || isSkill;
+        const maxTiltX = isProject ? 8.5 : isSkill ? 6.5 : 5;
+        const maxTiltY = isProject ? 10 : isSkill ? 7.5 : 6;
         let raf = 0;
+
+        card.addEventListener('pointerenter', () => {
+          if (hasSpotlight) card.classList.add('is-tilting');
+        });
+
         card.addEventListener('pointermove', (e) => {
           cancelAnimationFrame(raf);
           raf = requestAnimationFrame(() => {
             const r = card.getBoundingClientRect();
-            const px = (e.clientX - r.left) / r.width - 0.5;
-            const py = (e.clientY - r.top) / r.height - 0.5;
-            card.style.setProperty('--rx', `${(-py * 5).toFixed(2)}deg`);
-            card.style.setProperty('--ry', `${(px * 6).toFixed(2)}deg`);
+            const nx = (e.clientX - r.left) / r.width;
+            const ny = (e.clientY - r.top) / r.height;
+            const px = nx - 0.5;
+            const py = ny - 0.5;
+            card.style.setProperty('--rx', `${(-py * maxTiltX * 2).toFixed(2)}deg`);
+            card.style.setProperty('--ry', `${(px * maxTiltY * 2).toFixed(2)}deg`);
+            if (hasSpotlight) {
+              card.style.setProperty('--mx', `${(nx * 100).toFixed(1)}%`);
+              card.style.setProperty('--my', `${(ny * 100).toFixed(1)}%`);
+            }
           });
         });
+
         card.addEventListener('pointerleave', () => {
           cancelAnimationFrame(raf);
+          card.classList.remove('is-tilting');
           card.style.setProperty('--rx', '0deg');
           card.style.setProperty('--ry', '0deg');
+          if (hasSpotlight) {
+            card.style.setProperty('--mx', '50%');
+            card.style.setProperty('--my', '50%');
+          }
         });
       });
     });

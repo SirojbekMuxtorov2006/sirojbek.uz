@@ -27,8 +27,8 @@ function init() {
   const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 100);
   camera.position.z = 14;
 
-  const BLUE = new THREE.Color('#3b82f6');
-  const SKY = new THREE.Color('#38bdf8');
+  const BLUE = new THREE.Color('#ff5722');
+  const SKY = new THREE.Color('#e4beb4');
 
   /* ---------- Particle network ---------- */
   const isSmall = () => innerWidth < 768;

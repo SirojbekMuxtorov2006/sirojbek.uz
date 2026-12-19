@@ -15,7 +15,7 @@ if (canvas && innerWidth >= 768) {
     const camera = new THREE.PerspectiveCamera(50, 1, 0.1, 100);
     camera.position.z = 16;
 
-    const palette = ['#3b82f6', '#38bdf8', '#60a5fa', '#34d399'];
+    const palette = ['#ff5722', '#ff7043', '#e4beb4', '#333535'];
     const geos = [
       new THREE.IcosahedronGeometry(1, 0), new THREE.OctahedronGeometry(1, 0),
       new THREE.TetrahedronGeometry(1, 0), new THREE.TorusGeometry(0.8, 0.22, 8, 20),
