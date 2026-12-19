@@ -25,6 +25,13 @@
 
   <!-- Main Design System Stylesheet -->
   <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    try {
+      if (localStorage.getItem('sirojbek_theme') === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    } catch (_) {}
+  </script>
 </head>
 <body>
 
@@ -62,6 +69,16 @@
           <button type="button" class="lang-btn" data-lang-btn="uz" aria-pressed="true">UZ</button>
           <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
         </div>
+
+        <button
+          type="button"
+          id="themeToggleBtn"
+          class="theme-toggle-btn"
+          aria-label="Yorug‘ rejimga o‘tish"
+          title="Dark / Light mode"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">light_mode</span>
+        </button>
 
         <a href="#contact" class="nav-cta-pill">
           <span data-i18n="nav_cta">Bog‘lanish</span>

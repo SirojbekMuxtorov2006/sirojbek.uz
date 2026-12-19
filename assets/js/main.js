@@ -8,6 +8,42 @@ document.addEventListener('DOMContentLoaded', () => {
   const supportsFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
 
   /* ==========================================================================
+     0. DARK / LIGHT THEME TOGGLE (Persisted in localStorage)
+     ========================================================================== */
+  const themeToggleBtn = document.getElementById('themeToggleBtn');
+  const rootEl = document.documentElement;
+
+  function syncThemeUI(theme) {
+    if (!themeToggleBtn) return;
+    const isLight = theme === 'light';
+    const icon = themeToggleBtn.querySelector('.material-symbols-outlined');
+    if (icon) icon.textContent = isLight ? 'dark_mode' : 'light_mode';
+    themeToggleBtn.setAttribute('aria-pressed', String(isLight));
+    themeToggleBtn.setAttribute(
+      'aria-label',
+      isLight ? 'Qorong‘i rejimga o‘tish' : 'Yorug‘ rejimga o‘tish'
+    );
+  }
+
+  function applyTheme(theme) {
+    if (theme === 'light') {
+      rootEl.setAttribute('data-theme', 'light');
+    } else {
+      rootEl.removeAttribute('data-theme');
+    }
+    try {
+      localStorage.setItem('sirojbek_theme', theme);
+    } catch (_) {}
+    syncThemeUI(theme);
+  }
+
+  syncThemeUI(rootEl.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
+  themeToggleBtn?.addEventListener('click', () => {
+    const next = rootEl.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    applyTheme(next);
+  });
+
+  /* ==========================================================================
      1. BILINGUAL UZ / EN INSTANT LANGUAGE SWITCHER
      ========================================================================== */
   const I18N = {
